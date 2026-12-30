@@ -10,17 +10,17 @@ Special attention is given to malignant recall because false-negative prediction
 
 # Dataset
 
-# Dataset: Breast Cancer Wisconsin Diagnostic
+Dataset: Breast Cancer Wisconsin Diagnostic
 
- # Source: Scikit-learn built-in dataset
+ Source: Scikit-learn built-in dataset
 
-# Total samples: 569
+Total samples: 569
 
-# Features: 30 numerical features
+ Features: 30 numerical features
 
-# Target classes: Benign and Malignant
+ Target classes: Benign and Malignant
 
-# Target encoding: 0 = Benign, 1 = Malignant
+ Target encoding: 0 = Benign, 1 = Malignant
 
 The dataset is loaded directly through Scikit-learn, so no external CSV file is required.
 
